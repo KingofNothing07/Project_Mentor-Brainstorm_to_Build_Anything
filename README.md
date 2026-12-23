@@ -93,8 +93,19 @@ The skill states its proposed load path (Capture / Lite / Full) and mode with th
 |------|------------|
 | [`Project_Mentor-Skill-v01.03.18.md`](Project_Mentor-Skill-v01.03.18.md) | Full skill (v01.03.18). Recommended for real projects. |
 | [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md) | Lite skill (v01.01.02). Same core rules and log format. |
-| [`Project Mentor v01.03.18 mind map.html`](Project%20Mentor%20v01.03.18%20mind%20map.html) | Interactive mind map of the full skill structure. |
+| [`Project Mentor v01.03.18 mind map.html`](Project%20Mentor%20v01.03.18%20mind%20map.html) | Interactive mind map of the full skill structure. [View it rendered](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KingofNothing07/Project_Mentor-Brainstorm_to_Build_Anything/main/Project%20Mentor%20v01.03.18%20mind%20map.html). |
 | [`LICENSE`](LICENSE) | MIT License. |
+
+
+---
+
+## See the mind map
+
+The skill can build an interactive mind map of a project log (modules, edges, and structure). Here is an example of the full skill structure itself:
+
+**[Open the interactive mind map](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KingofNothing07/Project_Mentor-Brainstorm_to_Build_Anything/main/Project%20Mentor%20v01.03.18%20mind%20map.html)**
+
+(GitHub shows the HTML source by default. The link above renders it so you can explore the map.)
 
 ---
 
