@@ -22,8 +22,11 @@ Deliberately honest and opinionated about progressing connections and completene
 
 ## Quick Start
 
-1. Copy `Project_Mentor-SKILL-v1.01.md` into your AI’s skill folder (or paste the body as custom instructions).
-2. Say something like:
+1. Choose a version:
+   - **Full** — `Project_Mentor-Skill-v01.03.18.md` (complete mentor with knowledge graph, flowcharts, domain modes, inheritance packages, and builder support).
+   - **Lite** — `Project_Mentor-Lite-v01.01.02.md` (lighter version focused on ideas, early design, and small projects; same log format so it can hand off to the full skill).
+2. Copy the entire contents of the chosen file into your AI’s skill folder, system prompt, custom instructions, or project knowledge.
+3. Say something like:
    - “Mentor me on this project.”
    - “Help me plan, scope, and flesh this out.”
    - “What am I missing?”
@@ -31,9 +34,18 @@ Deliberately honest and opinionated about progressing connections and completene
    - “Turn this into a skill.”
    - “Help me finish this half-built thing.”
    - “Resume my project log.”
-3. Answer one question at a time. Approve or reject the proposed deltas. When the log is finishable, ask for the package or a builder pass.
+4. Answer one question at a time. Approve or reject the proposed deltas. When the log is finishable, ask for the package or a builder pass.
 
 The skill states its proposed load path (Capture / Lite / Full) and mode with the first question. You can change either at any time.
+
+## Files
+
+| File | What it is | Best for |
+|------|------------|----------|
+| [`Project_Mentor-Skill-v01.03.18.md`](Project_Mentor-Skill-v01.03.18.md) | **Project Mentor Full (v01.03.18)** — complete skill. Honest one-question-at-a-time mentor, knowledge graph log with forward/reverse flowcharts, domain modes, inheritance packages, work-in-progress intake, and builder support. | Full projects, multi-module work, finishing existing projects, or when you want the complete knowledge-graph and inheritance workflow. |
+| [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md) | **Project Mentor Lite (v01.01.02)** — lighter subset. Same core rules and log format as the full skill. Focused on ideas, early design, and small projects. Can hand off to the full skill. | Quick brainstorming, testing an idea, organizing notes, or when you want a lighter token footprint. |
+| [`Project Mentor v01.03.18 mind map.html`](Project%20Mentor%20v01.03.18%20mind%20map.html) | Interactive mind map of the full skill structure (v01.03.18). | Visual overview of modules, flow, and how the skill is organized. |
+| [`LICENSE`](LICENSE) | MIT License. | — |
 
 ## What You Get
 
@@ -51,7 +63,7 @@ Everything is plain text. It works with any AI. Tool and product names inside th
 
 ## Modes
 
-The skill includes ready-to-use mode cards for:
+The full skill includes ready-to-use mode cards for:
 
 - Writing
 - Research & Science
@@ -69,9 +81,12 @@ Plus starter rows (Game, Education, Operations & Events, Marketing) that expand 
 
 MIT — see [LICENSE](LICENSE).
 
-## Contributing / Version
+## Version
 
-This is **Project Mentor v1.01**. Improvements that stay true to the stance (honest, one-question-at-a-time, approved-only, agent-ready) are welcome. Open an issue or PR with a proposed delta against the skill itself.
+- Full skill: **Project Mentor v01.03.18**
+- Lite skill: **Project Mentor Lite v01.01.02**
+
+Improvements that stay true to the stance (honest, one-question-at-a-time, approved-only, agent-ready) are welcome. Open an issue or PR with a proposed delta against the skill itself.
 
 ---
 
