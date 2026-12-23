@@ -2,13 +2,13 @@
 
 **The honest design partner that turns messy ideas into an approved, agent-ready knowledge graph — one question at a time.**
 
-Most AI skills jump straight to “here’s a plan” or “here’s the code.” They lose the thread, bury assumptions, and leave you with something you can’t hand to another agent without starting over. Project Mentor does the opposite. It treats your project like a living design document that must stay honest, versioned, and readable by both humans and AIs. Only what you approve becomes binding. Everything else stays provisional until you say yes.
+Most AI skills jump straight to a finished plan or code. They bury assumptions, lose earlier decisions, and produce something you can’t cleanly hand to another agent. Project Mentor does the opposite. It builds a living design document that stays honest, versioned, and readable by both humans and AIs. Only what you approve becomes binding. Everything else stays provisional until you say yes.
 
-Drop the skill into any AI that accepts custom instructions or skill files. It works for code, systems, businesses, writing, research, trading strategies, 3D models, video, games, hardware, skills themselves — anything you want to design and finish.
+It works for code, systems, businesses, writing, research, trading strategies, 3D models, video, games, hardware, skills themselves — anything you want to design and finish. Drop it into any AI that accepts custom instructions or skill files.
 
 ---
 
-## What it actually does
+## What it does
 
 Project Mentor runs a structured conversation that builds a **project log** shaped as a knowledge graph:
 
@@ -20,22 +20,22 @@ Project Mentor runs a structured conversation that builds a **project log** shap
 6. **Package** — Produce an inheritance document + approved log + manifest + director brief that any other AI or agent can continue from.
 7. **Build or hand-off** — Generate working artifacts yourself or hand clean prompts to other agents.
 
-The log is written for an LLM reader first. A director (you, or another AI) can turn it into precise prompts without re-explaining the whole project.
+The log is written for an LLM reader first. You (or another AI acting as director) can turn it into precise prompts without re-explaining the whole project.
 
 ---
 
-## Standout features other skills usually miss
+## Standout features
 
 | Feature | Why it matters |
 |---------|----------------|
-| **Reverse flowchart** | Shows what must exist *before* something else can be built. Most plans only show the forward path; this one reveals the real build order and the blockers. |
+| **Reverse flowchart** | Shows what must exist *before* something else can be built. Most plans only show the forward path; this reveals the real build order and the blockers. |
 | **Knowledge graph with typed edges** | Modules aren’t a flat list. Dependencies, interfaces, and flows are explicit so both you and later agents can see the structure. |
 | **One decision question at a time** | Highest-leverage question only. No wall of options. Keeps momentum without decision fatigue. |
 | **Approved deltas only** | Nothing changes the binding log unless you explicitly approve it. Working notes stay separate. No silent drift. |
-| **Inheritance packages** | A clean hand-off document + approved log + manifest. Another AI (or a different session of the same AI) can pick up exactly where you left off without re-interviewing you. |
+| **Inheritance packages** | A clean hand-off document + approved log + manifest. Another AI (or a later session) can pick up exactly where you left off without re-interviewing you. |
 | **Work-in-progress intake** | Drop in a half-built project. It diagnoses, condenses, fixes gaps, and finishes instead of forcing you to start over. |
 | **Domain modes on demand** | Ready modes for Writing, Research & Science, Trading & Quant, 3D & Mesh, Video & YouTube, Systems Designer, Venture, Hardware, Creative Media, plus a Domain Creator for anything else. |
-| **Honest pushback** | It will tell you when something won’t work, contradicts itself, or is risky — and offer a fix. You still decide. |
+| **Honest pushback** | It tells you when something won’t work, contradicts itself, or is risky — and offers a fix. You still decide. |
 | **Plain-text, tool-agnostic** | Works in any AI. Tool and product names inside the skill are examples, never dependencies. |
 
 ---
@@ -44,12 +44,12 @@ The log is written for an LLM reader first. A director (you, or another AI) can 
 
 Most project or planning skills fall into a few patterns:
 
-- **Single-shot planners** — Give them a prompt, get a big plan back. Hard to revise piece-by-piece, easy for assumptions to hide, and the output usually can’t be handed to another agent cleanly.
-- **Chat-memory approaches** — Rely on the conversation history. Context drifts, earlier decisions get lost or contradicted, and resuming later is unreliable.
-- **Code-first generators** — Jump to implementation. Great for small scripts, weak at design integrity, scope control, or multi-module work that needs to stay consistent.
-- **Generic “brainstorm with me” prompts** — Fun in the moment, but produce no durable, structured artifact you can audit or hand off.
+- **Single-shot planners** give you a big plan in one go. Hard to revise piece-by-piece, easy for assumptions to hide, and the output usually can’t be handed to another agent cleanly.
+- **Chat-memory approaches** rely on conversation history. Context drifts, earlier decisions get lost or contradicted, and resuming later is unreliable.
+- **Code-first generators** jump to implementation. Strong for small scripts, weak at design integrity, scope control, or multi-module consistency.
+- **Generic brainstorm prompts** are fun in the moment but produce no durable, structured artifact you can audit or hand off.
 
-Project Mentor is built for the middle ground that most skills skip: a durable, versioned, agent-readable design log that stays honest under revision and can be continued by any AI. The reverse flowchart, approved-only deltas, and inheritance packages are the pieces that make the difference when a project is larger than one chat or needs to move between tools and agents.
+Project Mentor is built for the middle ground most skills skip: a durable, versioned, agent-readable design log that stays honest under revision and can be continued by any AI. The reverse flowchart, approved-only deltas, and inheritance packages are what make the difference when a project is larger than one chat or needs to move between tools and agents.
 
 ---
 
@@ -87,27 +87,24 @@ The skill states its proposed load path (Capture / Lite / Full) and mode with th
 
 ---
 
+## See the mind map
+
+The skill can build an interactive mind map of a project log (modules, edges, and structure). Here is an example of the full skill structure itself:
+
+**[Download the mind map](Project_Mentor_MindMap_v01.03.18.html)** and open the file in any browser. It’s fully self-contained and the 3D map will render.
+
+(GitHub shows the HTML source when you view the file on the site. Downloading and opening it locally is the reliable way to see the interactive map. A preview link is available but often fails to load the 3D graph.)
+
+---
+
 ## Files
 
 | File | What it is |
 |------|------------|
 | [`Project_Mentor-Skill-v01.03.18.md`](Project_Mentor-Skill-v01.03.18.md) | Full skill (v01.03.18). Recommended for real projects. |
 | [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md) | Lite skill (v01.01.02). Same core rules and log format. |
-| [`Project_Mentor_MindMap_v01.03.18.html`](Project_Mentor_MindMap_v01.03.18.html) | Interactive mind map of the full skill structure. [View it rendered](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KingofNothing07/Project_Mentor-Brainstorm_to_Build_Anything/main/Project_Mentor_MindMap_v01.03.18.html) or download and open in a browser. |
+| [`Project_Mentor_MindMap_v01.03.18.html`](Project_Mentor_MindMap_v01.03.18.html) | Interactive mind map of the full skill structure. Download and open in a browser to view. |
 | [`LICENSE`](LICENSE) | MIT License. |
-
-
----
-
-## See the mind map
-
-The skill can build an interactive mind map of a project log (modules, edges, and structure). Here is an example of the full skill structure itself:
-
-**[Open the interactive mind map](https://htmlpreview.github.io/?https://raw.githubusercontent.com/KingofNothing07/Project_Mentor-Brainstorm_to_Build_Anything/main/Project_Mentor_MindMap_v01.03.18.html)**
-
-GitHub shows the HTML source by default. The link above renders it so you can explore the map.
-
-If the preview doesn’t load, download [`Project_Mentor_MindMap_v01.03.18.html`](Project_Mentor_MindMap_v01.03.18.html) and open it in any browser — it’s fully self-contained.
 
 ---
 
