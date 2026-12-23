@@ -6,9 +6,40 @@ Drop this skill into any AI that supports custom skills or system prompts. It ca
 
 Works for code, systems, businesses, writing, research, trading strategies, 3D models, video, games, skills themselves, and anything else. From a single script to a multi-module product.
 
-## Why Project Mentor?
+---
 
-Most AI skills are good at one or a few things and wander. This skill helps with any project/design and keeps a structured, versioned, agent-readable log:
+## What Project Mentor Does That Most Skills Don’t
+
+Most AI skills are good at generating text, code, or plans on demand. They tend to drift, lose structure across turns, or treat the conversation as the source of truth. Project Mentor is built differently:
+
+| Capability | What it does | Why it stands out |
+|------------|--------------|-------------------|
+| **Reverse flowchart** | Shows the build order — what must exist *before* something else can be built. Every node is reachable from Root in the reverse direction. | Most tools only show “what happens next.” This forces the dependencies and the actual construction sequence into the open so you can’t skip foundational pieces. |
+| **Forward flowchart** | Shows the operational flow — what happens when the system runs. | Pairing it with the reverse flowchart gives both “how it works” and “what has to be built first.” |
+| **Knowledge graph log** | Typed edges (`flows-to`, `depends-on`, `interfaces-with`, etc.), stable IDs, and status (Open / Approved / Parked / Retired). | The log is the source of truth, not the chat history. After a context reset the skill re-reads the log instead of relying on memory. |
+| **Approved deltas only** | Nothing enters or changes the approved log (or your files) without an explicit yes. Derived views (flowcharts, counts, First gaps) update freely because they only restate approved content. | Prevents silent scope creep or the model “improving” things you didn’t ask for. |
+| **One decision question at a time** | Highest-leverage question first. Options are recommended. Clarity questions are separate and limited. | Keeps the conversation focused instead of dumping a menu or multi-part form. |
+| **Inheritance packages** | A self-contained hand-off (Approved Log + inheritance document + manifest + Director brief) that any other AI or agent can pick up and continue from without re-explaining the design. | Most skills produce a plan that dies with the conversation. This produces a durable, agent-readable artifact. |
+| **Work-in-progress intake** | Can take an existing half-built project, diagnose gaps and contradictions, and continue from the current state instead of starting over. | Useful when you already have notes, code, or a partial design and want to finish rather than restart. |
+| **Domain modes + Domain Creator** | Ready modes (Writing, Research, Trading, 3D, Video, Systems, Venture, Hardware, Creative Media, etc.) plus the ability to create a custom mode for any field. | Adapts the interview and structure to the kind of work without forcing a one-size-fits-all template. |
+| **Every node justified by its parent** | Every module must be reachable from Root in the reverse flowchart, and children must together cover the parent’s purpose with nothing extra. | Surfaces missing pieces and orphaned ideas instead of letting them accumulate. |
+| **Honest limits** | States what it can and cannot do in the current host (file writing, web search, code execution, etc.) and never claims tools that aren’t available. | Avoids the common failure mode of promising features the environment can’t support. |
+
+---
+
+## Standout Features
+
+- **Reverse flowchart** — the build order. What must exist before something else can be built. This is one of the clearest differentiators from typical planning or mind-mapping tools.
+- **Forward + reverse pairing** — operational flow and construction sequence in the same log.
+- **Approved-only knowledge graph** — stable IDs, typed edges, and a log that survives context resets.
+- **Inheritance packages** — a clean hand-off any other agent can continue from.
+- **One question at a time** — focused decisions instead of open-ended brainstorming that loses structure.
+- **Domain modes** — including the ability to create a new mode for any field.
+- **Work-in-progress diagnosis** — can pick up existing work instead of forcing a restart.
+
+---
+
+## Why Project Mentor?
 
 - **Knowledge graph** with typed edges (`flows-to`, `depends-on`, `interfaces-with`, …)
 - **Forward flowchart** (what happens) and **reverse flowchart** (what must exist first — the build order)
@@ -19,6 +50,8 @@ Most AI skills are good at one or a few things and wander. This skill helps with
 - **Work-in-progress intake** for diagnosing and finishing existing projects
 
 Deliberately honest and opinionated about progressing connections and completeness, while inherently adaptable to maintain your intended design structure.
+
+---
 
 ## Quick Start
 
@@ -38,6 +71,8 @@ Deliberately honest and opinionated about progressing connections and completene
 
 The skill states its proposed load path (Capture / Lite / Full) and mode with the first question. You can change either at any time.
 
+---
+
 ## Files
 
 | File | What it is | Best for |
@@ -46,6 +81,8 @@ The skill states its proposed load path (Capture / Lite / Full) and mode with th
 | [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md) | **Project Mentor Lite (v01.01.02)** — lighter subset. Same core rules and log format as the full skill. Focused on ideas, early design, and small projects. Can hand off to the full skill. | Quick brainstorming, testing an idea, organizing notes, or when you want a lighter token footprint. |
 | [`Project Mentor v01.03.18 mind map.html`](Project%20Mentor%20v01.03.18%20mind%20map.html) | Interactive mind map of the full skill structure (v01.03.18). | Visual overview of modules, flow, and how the skill is organized. |
 | [`LICENSE`](LICENSE) | MIT License. | — |
+
+---
 
 ## What You Get
 
@@ -60,6 +97,8 @@ The skill states its proposed load path (Capture / Lite / Full) and mode with th
 | Build or hand-off | Working artifacts or prompts ready for other agents |
 
 Everything is plain text. It works with any AI. Tool and product names inside the skill are examples, never dependencies.
+
+---
 
 ## Modes
 
@@ -76,6 +115,8 @@ The full skill includes ready-to-use mode cards for:
 - Creative Media
 
 Plus starter rows (Game, Education, Operations & Events, Marketing) that expand into full cards when loaded, and a Domain Creator so you can add any field (medicine, physics, fabrication, …).
+
+---
 
 ## License
 
