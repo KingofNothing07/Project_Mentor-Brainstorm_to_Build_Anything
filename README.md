@@ -14,7 +14,7 @@ Project Mentor runs a structured conversation that builds a **project log** shap
 
 1. **Capture** — Turn loose notes, half-finished work, or a raw idea into organized modules.
 2. **Root** — Lock purpose, success criteria, constraints, and the overall flow.
-3. **Map** — Add modules and typed edges (`flows-to`, `depends-on`, `interfaces-with`, …). Builds both a forward flowchart (what happens) and a reverse flowchart (what must exist first).
+3. **Map** — Add modules and typed edges (`flows-to`, `depends-on`, `interfaces-with`, …).
 4. **Detail** — Fill sections, decisions, acceptance tests, and exact values.
 5. **Audit** — Surface contradictions, gaps, and reverse-flowchart blockers as proposed deltas.
 6. **Package** — Produce an inheritance document + approved log + manifest + director brief that any other AI or agent can continue from.
@@ -28,17 +28,16 @@ The log is written for an LLM reader first. You (or another AI acting as directo
 
 | Feature | Why it matters |
 |---------|----------------|
-| **Forward flowchart** | Shows what happens, in order. The readable path through the design. |
+| **Forward flowchart** | Shows the main sequence of what happens. Clear, readable flow of the project. |
 | **Reverse flowchart** | Shows what must exist *before* something else can be built. Reveals the real build order and the blockers. Most plans only show the forward path. |
 | **Knowledge graph with typed edges** | Modules aren’t a flat list. Dependencies, interfaces, and flows are explicit so both you and later agents can see the structure. |
+| **Mind map builder** | Generates a mind map from the approved log — original text version and an interactive 3D version. Visual overview of modules, edges, and structure. |
+| **Mode cards / Domain modes** | Ready mode cards for Writing, Research & Science, Trading & Quant, 3D & Mesh, Video & YouTube, Systems Designer, Venture, Hardware, Creative Media, plus a Domain Creator for anything else. |
 | **One decision question at a time** | Highest-leverage question only. No wall of options. Keeps momentum without decision fatigue. |
 | **Approved deltas only** | Nothing changes the binding log unless you explicitly approve it. Working notes stay separate. No silent drift. |
 | **Inheritance packages** | A clean hand-off document + approved log + manifest. Another AI (or a later session) can pick up exactly where you left off without re-interviewing you. |
 | **Work-in-progress intake** | Drop in a half-built project. It diagnoses, condenses, fixes gaps, and finishes instead of forcing you to start over. |
-| **Mode cards** | Ready domain modes (Writing, Research & Science, Trading & Quant, 3D & Mesh, Video & YouTube, Systems Designer, Venture, Hardware & Physical Product, Creative Media) that shape questions, checklists, and defaults for that field. |
-| **Domain Creator** | Build a custom mode on the fly for any field that doesn’t have a ready card. |
 | **Honest pushback** | It tells you when something won’t work, contradicts itself, or is risky — and offers a fix. You still decide. |
-| **Mind map output** | Can generate an interactive mind map of the project log (modules, edges, structure). See the example in this repo. |
 | **Plain-text, tool-agnostic** | Works in any AI. Tool and product names inside the skill are examples, never dependencies. |
 
 ---
