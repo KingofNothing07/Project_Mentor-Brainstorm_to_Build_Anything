@@ -1,73 +1,87 @@
 # Project Mentor — Brainstorm to Build Anything
 
-**An honest, one-question-at-a-time design partner that turns messy ideas, notes, or half-finished work into an approved, agent-ready project log shaped as a knowledge graph.**
+**The honest design partner that turns messy ideas into an approved, agent-ready knowledge graph — one question at a time.**
 
-Drop this skill into any AI that supports custom skills or system prompts. It captures brainstorms, scopes the work, surfaces gaps, builds a living knowledge graph with forward and reverse flowcharts, and either builds from the log or hands off a clean **inheritance package** that any other AI or agent can continue from. Only what you approve is binding.
+Most AI skills jump straight to “here’s a plan” or “here’s the code.” They lose the thread, bury assumptions, and leave you with something you can’t hand to another agent without starting over. Project Mentor does the opposite. It treats your project like a living design document that must stay honest, versioned, and readable by both humans and AIs. Only what you approve becomes binding. Everything else stays provisional until you say yes.
 
-Works for code, systems, businesses, writing, research, trading strategies, 3D models, video, games, skills themselves, and anything else. From a single script to a multi-module product.
-
----
-
-## What Project Mentor Does That Most Skills Don’t
-
-Most AI skills are good at generating text, code, or plans on demand. They tend to drift, lose structure across turns, or treat the conversation as the source of truth. Project Mentor is built differently:
-
-| Capability | What it does | Why it stands out |
-|------------|--------------|-------------------|
-| **Reverse flowchart** | Shows the build order — what must exist *before* something else can be built. Every node is reachable from Root in the reverse direction. | Most tools only show “what happens next.” This forces the dependencies and the actual construction sequence into the open so you can’t skip foundational pieces. |
-| **Forward flowchart** | Shows the operational flow — what happens when the system runs. | Pairing it with the reverse flowchart gives both “how it works” and “what has to be built first.” |
-| **Knowledge graph log** | Typed edges (`flows-to`, `depends-on`, `interfaces-with`, etc.), stable IDs, and status (Open / Approved / Parked / Retired). | The log is the source of truth, not the chat history. After a context reset the skill re-reads the log instead of relying on memory. |
-| **Approved deltas only** | Nothing enters or changes the approved log (or your files) without an explicit yes. Derived views (flowcharts, counts, First gaps) update freely because they only restate approved content. | Prevents silent scope creep or the model “improving” things you didn’t ask for. |
-| **One decision question at a time** | Highest-leverage question first. Options are recommended. Clarity questions are separate and limited. | Keeps the conversation focused instead of dumping a menu or multi-part form. |
-| **Inheritance packages** | A self-contained hand-off (Approved Log + inheritance document + manifest + Director brief) that any other AI or agent can pick up and continue from without re-explaining the design. | Most skills produce a plan that dies with the conversation. This produces a durable, agent-readable artifact. |
-| **Work-in-progress intake** | Can take an existing half-built project, diagnose gaps and contradictions, and continue from the current state instead of starting over. | Useful when you already have notes, code, or a partial design and want to finish rather than restart. |
-| **Domain modes + Domain Creator** | Ready modes (Writing, Research, Trading, 3D, Video, Systems, Venture, Hardware, Creative Media, etc.) plus the ability to create a custom mode for any field. | Adapts the interview and structure to the kind of work without forcing a one-size-fits-all template. |
-| **Every node justified by its parent** | Every module must be reachable from Root in the reverse flowchart, and children must together cover the parent’s purpose with nothing extra. | Surfaces missing pieces and orphaned ideas instead of letting them accumulate. |
-| **Honest limits** | States what it can and cannot do in the current host (file writing, web search, code execution, etc.) and never claims tools that aren’t available. | Avoids the common failure mode of promising features the environment can’t support. |
+Drop the skill into any AI that accepts custom instructions or skill files. It works for code, systems, businesses, writing, research, trading strategies, 3D models, video, games, hardware, skills themselves — anything you want to design and finish.
 
 ---
 
-## Standout Features
+## What it actually does
 
-- **Reverse flowchart** — the build order. What must exist before something else can be built. This is one of the clearest differentiators from typical planning or mind-mapping tools.
-- **Forward + reverse pairing** — operational flow and construction sequence in the same log.
-- **Approved-only knowledge graph** — stable IDs, typed edges, and a log that survives context resets.
-- **Inheritance packages** — a clean hand-off any other agent can continue from.
-- **One question at a time** — focused decisions instead of open-ended brainstorming that loses structure.
-- **Domain modes** — including the ability to create a new mode for any field.
-- **Work-in-progress diagnosis** — can pick up existing work instead of forcing a restart.
+Project Mentor runs a structured conversation that builds a **project log** shaped as a knowledge graph:
+
+1. **Capture** — Turn loose notes, half-finished work, or a raw idea into organized modules.
+2. **Root** — Lock purpose, success criteria, constraints, and the overall flow.
+3. **Map** — Add modules and typed edges (`flows-to`, `depends-on`, `interfaces-with`, …).
+4. **Detail** — Fill sections, decisions, acceptance tests, and exact values.
+5. **Audit** — Surface contradictions, gaps, and reverse-flowchart blockers as proposed deltas.
+6. **Package** — Produce an inheritance document + approved log + manifest + director brief that any other AI or agent can continue from.
+7. **Build or hand-off** — Generate working artifacts yourself or hand clean prompts to other agents.
+
+The log is written for an LLM reader first. A director (you, or another AI) can turn it into precise prompts without re-explaining the whole project.
 
 ---
 
-## Why Project Mentor?
+## Standout features other skills usually miss
 
-- **Knowledge graph** with typed edges (`flows-to`, `depends-on`, `interfaces-with`, …)
-- **Forward flowchart** (what happens) and **reverse flowchart** (what must exist first — the build order)
-- **One question at a time**, highest-leverage first
-- **Approved deltas only** — nothing changes without your explicit yes
-- **Domain modes** (Build, Venture, Writing, Research & Science, Trading & Quant, 3D & Mesh, Video & YouTube, Systems Designer, Hardware, Creative Media, and custom modes you can create)
-- **Inheritance packages** that let other AIs pick up the exact approved design without re-explaining everything
-- **Work-in-progress intake** for diagnosing and finishing existing projects
+| Feature | Why it matters |
+|---------|----------------|
+| **Reverse flowchart** | Shows what must exist *before* something else can be built. Most plans only show the forward path; this one reveals the real build order and the blockers. |
+| **Knowledge graph with typed edges** | Modules aren’t a flat list. Dependencies, interfaces, and flows are explicit so both you and later agents can see the structure. |
+| **One decision question at a time** | Highest-leverage question only. No wall of options. Keeps momentum without decision fatigue. |
+| **Approved deltas only** | Nothing changes the binding log unless you explicitly approve it. Working notes stay separate. No silent drift. |
+| **Inheritance packages** | A clean hand-off document + approved log + manifest. Another AI (or a different session of the same AI) can pick up exactly where you left off without re-interviewing you. |
+| **Work-in-progress intake** | Drop in a half-built project. It diagnoses, condenses, fixes gaps, and finishes instead of forcing you to start over. |
+| **Domain modes on demand** | Ready modes for Writing, Research & Science, Trading & Quant, 3D & Mesh, Video & YouTube, Systems Designer, Venture, Hardware, Creative Media, plus a Domain Creator for anything else. |
+| **Honest pushback** | It will tell you when something won’t work, contradicts itself, or is risky — and offer a fix. You still decide. |
+| **Plain-text, tool-agnostic** | Works in any AI. Tool and product names inside the skill are examples, never dependencies. |
 
-Deliberately honest and opinionated about progressing connections and completeness, while inherently adaptable to maintain your intended design structure.
+---
+
+## How it compares
+
+Most project or planning skills fall into a few patterns:
+
+- **Single-shot planners** — Give them a prompt, get a big plan back. Hard to revise piece-by-piece, easy for assumptions to hide, and the output usually can’t be handed to another agent cleanly.
+- **Chat-memory approaches** — Rely on the conversation history. Context drifts, earlier decisions get lost or contradicted, and resuming later is unreliable.
+- **Code-first generators** — Jump to implementation. Great for small scripts, weak at design integrity, scope control, or multi-module work that needs to stay consistent.
+- **Generic “brainstorm with me” prompts** — Fun in the moment, but produce no durable, structured artifact you can audit or hand off.
+
+Project Mentor is built for the middle ground that most skills skip: a durable, versioned, agent-readable design log that stays honest under revision and can be continued by any AI. The reverse flowchart, approved-only deltas, and inheritance packages are the pieces that make the difference when a project is larger than one chat or needs to move between tools and agents.
+
+---
+
+## Who it’s for
+
+- You have an idea and want to stress-test it before building.
+- You have half-finished work and want it diagnosed, condensed, and finished.
+- You want a design that another AI or agent can continue without you re-explaining everything.
+- You’re building something multi-module (app, system, content pipeline, business, game, hardware, skill) and need the structure to stay consistent.
+- You want honest pushback instead of cheerful agreement.
+
+It is deliberately *not* for one-off questions, plain summaries, stock picks, single bug fixes, or daily to-do lists.
 
 ---
 
 ## Quick Start
 
-1. Choose a version:
-   - **Full** — `Project_Mentor-Skill-v01.03.18.md` (complete mentor with knowledge graph, flowcharts, domain modes, inheritance packages, and builder support).
-   - **Lite** — `Project_Mentor-Lite-v01.01.02.md` (lighter version focused on ideas, early design, and small projects; same log format so it can hand off to the full skill).
-2. Copy the entire contents of the chosen file into your AI’s skill folder, system prompt, custom instructions, or project knowledge.
-3. Say something like:
+1. Pick a version:
+   - **Full** — [`Project_Mentor-Skill-v01.03.18.md`](Project_Mentor-Skill-v01.03.18.md)  
+     Complete mentor: knowledge graph, forward + reverse flowcharts, domain modes, inheritance packages, work-in-progress intake, and builder support.
+   - **Lite** — [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md)  
+     Lighter version for ideas and early design. Same log format, so it can hand off to the full skill later.
+2. Copy the entire contents of the file into your AI’s skill folder, system prompt, custom instructions, or project knowledge.
+3. Start with something like:
    - “Mentor me on this project.”
    - “Help me plan, scope, and flesh this out.”
    - “What am I missing?”
    - “Poke holes in my plan.”
-   - “Turn this into a skill.”
    - “Help me finish this half-built thing.”
+   - “Turn this into a skill.”
    - “Resume my project log.”
-4. Answer one question at a time. Approve or reject the proposed deltas. When the log is finishable, ask for the package or a builder pass.
+4. Answer one question at a time. Approve or reject the proposed deltas. When the log is ready, ask for the inheritance package or a builder pass.
 
 The skill states its proposed load path (Capture / Lite / Full) and mode with the first question. You can change either at any time.
 
@@ -75,60 +89,21 @@ The skill states its proposed load path (Capture / Lite / Full) and mode with th
 
 ## Files
 
-| File | What it is | Best for |
-|------|------------|----------|
-| [`Project_Mentor-Skill-v01.03.18.md`](Project_Mentor-Skill-v01.03.18.md) | **Project Mentor Full (v01.03.18)** — complete skill. Honest one-question-at-a-time mentor, knowledge graph log with forward/reverse flowcharts, domain modes, inheritance packages, work-in-progress intake, and builder support. | Full projects, multi-module work, finishing existing projects, or when you want the complete knowledge-graph and inheritance workflow. |
-| [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md) | **Project Mentor Lite (v01.01.02)** — lighter subset. Same core rules and log format as the full skill. Focused on ideas, early design, and small projects. Can hand off to the full skill. | Quick brainstorming, testing an idea, organizing notes, or when you want a lighter token footprint. |
-| [`Project Mentor v01.03.18 mind map.html`](Project%20Mentor%20v01.03.18%20mind%20map.html) | Interactive mind map of the full skill structure (v01.03.18). | Visual overview of modules, flow, and how the skill is organized. |
-| [`LICENSE`](LICENSE) | MIT License. | — |
-
----
-
-## What You Get
-
-| Stage | Outcome |
-|-------|---------|
-| Capture | Organized idea notes, clustered into modules |
-| Root | Clear purpose, success criteria, constraints, overall flow |
-| Map | Modules, edges, coverage checklist run |
-| Detail | Sections, decisions, acceptance tests, exact values |
-| Audit | Contradictions, gaps, reverse-flowchart blockers surfaced as deltas |
-| Package | Inheritance document + Approved Log + files + manifest + Director brief |
-| Build or hand-off | Working artifacts or prompts ready for other agents |
-
-Everything is plain text. It works with any AI. Tool and product names inside the skill are examples, never dependencies.
-
----
-
-## Modes
-
-The full skill includes ready-to-use mode cards for:
-
-- Writing
-- Research & Science
-- Trading & Quant
-- 3D & Mesh
-- Video & YouTube
-- Systems Designer
-- Venture
-- Hardware & Physical Product
-- Creative Media
-
-Plus starter rows (Game, Education, Operations & Events, Marketing) that expand into full cards when loaded, and a Domain Creator so you can add any field (medicine, physics, fabrication, …).
+| File | What it is |
+|------|------------|
+| [`Project_Mentor-Skill-v01.03.18.md`](Project_Mentor-Skill-v01.03.18.md) | Full skill (v01.03.18). Recommended for real projects. |
+| [`Project_Mentor-Lite-v01.01.02.md`](Project_Mentor-Lite-v01.01.02.md) | Lite skill (v01.01.02). Same core rules and log format. |
+| [`Project Mentor v01.03.18 mind map.html`](Project%20Mentor%20v01.03.18%20mind%20map.html) | Interactive mind map of the full skill structure. |
+| [`LICENSE`](LICENSE) | MIT License. |
 
 ---
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — free to use, modify, and share. See [LICENSE](LICENSE).
 
-## Version
-
-- Full skill: **Project Mentor v01.03.18**
-- Lite skill: **Project Mentor Lite v01.01.02**
-
-Improvements that stay true to the stance (honest, one-question-at-a-time, approved-only, agent-ready) are welcome. Open an issue or PR with a proposed delta against the skill itself.
+Improvements that stay true to the stance (honest, one-question-at-a-time, approved-only, agent-ready) are welcome.
 
 ---
 
-*Built to help real projects succeed. One approved step at a time.*
+*One approved step at a time. A design you can hand to any AI.*
